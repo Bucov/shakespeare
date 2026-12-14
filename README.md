@@ -1,11 +1,6 @@
 # Shakespeare
 
-*A quiet reading room in your browser.*
-
-Shakespeare is a local-only browser book reader for **EPUB** and **PDF**(for now)
-files. Upload a book, read it, close the tab — it remembers where you left
-off. Nothing ever leaves your machine.
-
+Shakespeare is a vibe-coded slop browser app that is basically an EPUB and PDF reader, so if you have a file you can read books from your PC locally in the browser. I made it to test out the new Fable model, and because I need it.
 ## Features
 
 - **EPUB & PDF** — rendered with [epub.js](https://github.com/futurepress/epub.js)
