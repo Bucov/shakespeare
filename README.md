@@ -1,6 +1,11 @@
 # Shakespeare
 
 Shakespeare is a vibe-coded ~~slop~~ browser app that is basically an EPUB and PDF reader, so if you have a file you can read books from your PC locally in the browser. I made it to test out the new Fable model, and because I need it.
+<img width="1907" height="930" alt="image" src="https://github.com/user-attachments/assets/f374b8d8-9b4a-46a0-bf43-9aa970634db1" />
+
+
+
+
 ## Features
 
 - **EPUB & PDF** — rendered with [epub.js](https://github.com/futurepress/epub.js)
